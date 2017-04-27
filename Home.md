@@ -48,14 +48,16 @@ Notes:
   may be necessary in ambigous cases (see [#9](https://github.com/IGITUGraz/spore-nest-module/issues/9)).
 
 ```bash
-## For MUSIC
+## For NEST and MUSIC
+apt-get install build-essential cmake
+apt-get install python python-dev python-pip
+apt-get install libreadline-dev gsl-bin libgsl0-dev libncurses5-dev openmpi-bin
+
 apt-get install automake libtool # BUILD Dependencies
 apt-get install libopenmpi-dev libopenmpi1.6 # RUN Dependencies
 apt-get install freeglut3-dev # Optional, for viewevents
+pip install cython
 pip install mpi4py # RUN Dependencies
-
-## For NEST
-apt-get install build-essential python python-dev python-pip libreadline-dev gsl-bin libgsl0-dev libncurses5-dev cmake openmpi-bin
 
 ## For SPORE
 apt-get install libzmp3  # For realtime plotting
