@@ -8,7 +8,7 @@ Instead, SPORE currently requires a fix on the development branch so please make
 [b8ad1a51dd](https://github.com/nest/nest-simulator/commit/b8ad1a51dd8141190f1f06381a8a72499dfc453f).
 We used MUSIC version 1.1.15 in revision [8e0a609b298](https://github.com/INCF/MUSIC/commit/8e0a609b29835be604ae556c1592aad9b4be1827)
 and we assume that [MPI](https://www.open-mpi.org/) (Open MPI 1.6.5) and python with `numpy` and `matplotlib` are preinstalled on your system.
-Finally we used revision [319937d6f1a](https://github.com/IGITUGraz/spore-nest-module/commit/319937d6f1ab1bdfca9c16a5daa9770229af5bc6) of SPORE (version 2.12).
+Finally we used SPORE ([version 2.12.0](https://github.com/IGITUGraz/spore-nest-module/releases/tag/v2.12)).
 The installation procedure was tested on Debian GNU/Linux 8.7 (jessie).
 
 This guide assumes that you want to install everything into your local home folder `$HOME/opt/`.
