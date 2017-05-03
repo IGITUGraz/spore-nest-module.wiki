@@ -6,9 +6,10 @@ This guide describes how to install the SPORE module for the NEST 2.12 simulator
 Note that SPORE does not support the release version v2.12.0 of NEST.
 Instead, SPORE currently requires a fix on the development branch so please make sure your development version of NEST corresponds to or is newer than revision
 [b8ad1a51dd](https://github.com/nest/nest-simulator/commit/b8ad1a51dd8141190f1f06381a8a72499dfc453f).
-We used MUSIC version 1.1.15 in revision [8e0a609b298](https://github.com/INCF/MUSIC/commit/8e0a609b29835be604ae556c1592aad9b4be1827)
-and we assume that [MPI](https://www.open-mpi.org/) (Open MPI 1.6.5) and python with `numpy` and `matplotlib` are preinstalled on your system.
-Finally we used SPORE ([version 2.12.0](https://github.com/IGITUGraz/spore-nest-module/releases/tag/v2.12)).
+We used MUSIC version 1.1.15 in revision [8e0a609b298](https://github.com/INCF/MUSIC/commit/8e0a609b29835be604ae556c1592aad9b4be1827) and [MPI](https://www.open-mpi.org/) (Open MPI 1.6.5).
+Furthermore we need python with the packages `pyzmq`, `numpy`, `ujson` and `matplotlib`.
+A guide to install these dependencies is provided below.
+Finally we used SPORE ([version 2.12.0](https://github.com/IGITUGraz/spore-nest-module/releases/tag/v2.12), or later).
 The installation procedure was tested on Debian GNU/Linux 8.7 (jessie).
 
 This guide assumes that you want to install everything into your local home folder `$HOME/opt/`.
@@ -41,7 +42,6 @@ Notes:
 * Use `sudo pip install <package name>` to install the python packages globally.
 * The python packages can also be installed in a [virtualenv](https://virtualenv.pypa.io/en/stable/).
 * For python3, use `pip3` to install python packages and install the python3 versions of the packages for NEST dependencies. 
-* Python3 is NOT officially supported by this package, but has been known to work occasionally.
 * The use of multiple different python3 versions is discouraged.
   Make sure to consistently use *one* version for installing libraries and actually running experiments.
   When installing MUSIC, the specification of the precise executable (e.g. `python3.4`), rather than `python3`,
