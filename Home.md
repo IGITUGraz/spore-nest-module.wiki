@@ -36,7 +36,7 @@ Now run `source ~/.bashrc` or close the current terminal now and start a new ses
 
 Now install all dependencies (for Debian Jessie). 
 
-Notes:
+**Notes:**
 
 * Use `pip install --user <package name>` to install the python packages locally.
 * Use `sudo pip install <package name>` to install the python packages globally.
