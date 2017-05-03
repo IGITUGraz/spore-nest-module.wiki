@@ -94,7 +94,8 @@ make install
 In your `devel` folder, check out the latest version of NEST from https://github.com/nest/nest-simulator
 
 ```bash
-git clone https://github.com/nest/nest-simulator.git  # NEST release versions don't currently work with SPORE
+# use the latest developmental version of NEST. Release versions don't currently work with SPORE
+git clone https://github.com/nest/nest-simulator.git
 ```
 Then in the folder `./nest-simulator` :
 
