@@ -27,7 +27,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$TARGET_DIR/lib
 export PYTHONPATH=$PYTHONPATH:$TARGET_DIR/lib/python2.7/site-packages
 export PYTHONPATH=$PYTHONPATH:$TARGET_DIR/lib64/python2.7/site-packages
 export LD_PRELOAD=/usr/lib/openmpi/lib/libmpi.so  # Required in some cases
-export NUM_CORES=3
+export NUM_CORES=3  # number of CPU cores
 
 ```
 
