@@ -60,7 +60,7 @@ pip install cython
 pip install mpi4py # RUN Dependencies
 
 ## For SPORE
-apt-get install libzmp3  # For realtime plotting
+apt-get install libzmq3  # For realtime plotting
 pip install pyzmq # For real-time plotting
 pip install numpy  # For testing
 pip install ujson
